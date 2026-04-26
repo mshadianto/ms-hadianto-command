@@ -1,0 +1,26 @@
+{
+  "name": "ms-hadianto-command",
+  "private": true,
+  "version": "0.3.2",
+  "type": "module",
+  "description": "MS Hadianto Multi-Agent Command Center — OpenClaw-style terminal dashboard",
+  "author": "MS Hadianto <https://github.com/mshadianto>",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:gh": "VITE_BASE=/ms-hadianto-command/ vite build",
+    "preview": "vite preview",
+    "deploy:pages": "wrangler pages deploy dist --project-name=ms-hadianto-command",
+    "lint": "eslint src --ext js,jsx --report-unused-disable-directives --max-warnings 0"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.7",
+    "wrangler": "^3.99.0"
+  }
+}
